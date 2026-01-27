@@ -1,0 +1,90 @@
+{
+"frames": {
+	"bintang_sebar0001.png": {
+		"frame": {"x":74, "y":542, "w":22, "h":22},
+		"spriteSourceSize": {"x":83,"y":83,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0002.png": {
+		"frame": {"x":74, "y":494, "w":48, "h":47},
+		"spriteSourceSize": {"x":70,"y":71,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0003.png": {
+		"frame": {"x":0, "y":494, "w":73, "h":73},
+		"spriteSourceSize": {"x":58,"y":58,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0004.png": {
+		"frame": {"x":300, "y":448, "w":100, "h":100},
+		"spriteSourceSize": {"x":44,"y":44,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0005.png": {
+		"frame": {"x":437, "y":405, "w":124, "h":125},
+		"spriteSourceSize": {"x":32,"y":31,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0006.png": {
+		"frame": {"x":158, "y":336, "w":141, "h":141},
+		"spriteSourceSize": {"x":24,"y":24,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0007.png": {
+		"frame": {"x":0, "y":336, "w":157, "h":157},
+		"spriteSourceSize": {"x":16,"y":16,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0008.png": {
+		"frame": {"x":0, "y":171, "w":163, "h":164},
+		"spriteSourceSize": {"x":13,"y":12,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0009.png": {
+		"frame": {"x":0, "y":0, "w":170, "h":170},
+		"spriteSourceSize": {"x":9,"y":9,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0010.png": {
+		"frame": {"x":437, "y":274, "w":130, "h":130},
+		"spriteSourceSize": {"x":29,"y":29,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0011.png": {
+		"frame": {"x":310, "y":0, "w":132, "h":132},
+		"spriteSourceSize": {"x":28,"y":28,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0012.png": {
+		"frame": {"x":304, "y":139, "w":134, "h":134},
+		"spriteSourceSize": {"x":27,"y":27,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0013.png": {
+		"frame": {"x":300, "y":311, "w":136, "h":136},
+		"spriteSourceSize": {"x":26,"y":26,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0014.png": {
+		"frame": {"x":171, "y":0, "w":138, "h":138},
+		"spriteSourceSize": {"x":25,"y":25,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0015.png": {
+		"frame": {"x":164, "y":171, "w":139, "h":139},
+		"spriteSourceSize": {"x":24,"y":24,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	},
+	"bintang_sebar0016.png": {
+		"frame": {"x":97, "y":542, "w":18, "h":17},
+		"spriteSourceSize": {"x":25,"y":26,"w":187,"h":187},
+		"sourceSize": {"w":187,"h":187}
+	}
+
+},
+"meta": {
+	"image": "bintang_sebar.png",
+	"size": {"w": 568, "h": 568},
+	"scale": "1"
+}
+}

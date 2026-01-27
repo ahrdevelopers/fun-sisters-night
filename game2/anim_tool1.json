@@ -1,0 +1,40 @@
+{
+"frames": {
+	"anim_tool10001.png": {
+		"frame": {"x":0, "y":142, "w":335, "h":141},
+		"spriteSourceSize": {"x":0,"y":0,"w":335,"h":141},
+		"sourceSize": {"w":335,"h":141}
+	},
+	"anim_tool10002.png": {
+		"frame": {"x":0, "y":142, "w":335, "h":141},
+		"spriteSourceSize": {"x":0,"y":0,"w":335,"h":141},
+		"sourceSize": {"w":335,"h":141}
+	},
+	"anim_tool10003.png": {
+		"frame": {"x":0, "y":0, "w":335, "h":141},
+		"spriteSourceSize": {"x":0,"y":0,"w":335,"h":141},
+		"sourceSize": {"w":335,"h":141}
+	},
+	"anim_tool10004.png": {
+		"frame": {"x":0, "y":0, "w":335, "h":141},
+		"spriteSourceSize": {"x":0,"y":0,"w":335,"h":141},
+		"sourceSize": {"w":335,"h":141}
+	},
+	"anim_tool10005.png": {
+		"frame": {"x":0, "y":284, "w":329, "h":140},
+		"spriteSourceSize": {"x":0,"y":0,"w":335,"h":141},
+		"sourceSize": {"w":335,"h":141}
+	},
+	"anim_tool10006.png": {
+		"frame": {"x":0, "y":284, "w":329, "h":140},
+		"spriteSourceSize": {"x":0,"y":0,"w":335,"h":141},
+		"sourceSize": {"w":335,"h":141}
+	}
+
+},
+"meta": {
+	"image": "anim_tool1.png",
+	"size": {"w": 512, "h": 512},
+	"scale": "1"
+}
+}
